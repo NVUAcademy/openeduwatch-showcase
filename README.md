@@ -1,0 +1,2 @@
+# OpenEduWatch — Education information exploration
+OpenEduWatch explores a public-facing interface for viewing education-related information and comparing available indicators. Public overview: https://openeduwatch.verbaops.com/ . This page is an introduction to the project, not a claim of exhaustive data coverage, source-data accuracy, or licensed redistribution of third-party datasets. The showcase excludes data exports, source code and internal analytics. Users should consult original information providers when making consequential decisions.
